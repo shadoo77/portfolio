@@ -1,6 +1,6 @@
 {
   "Metadata": {
-    "title": "Mohamad Shadi Omar — Senior Frontend Developer",
+    "title": "Mohamad Shadi Omar — Senior Frontend / Fullstack Developer",
     "description": "Senior frontend- en fullstackdeveloper in Nederland. Ruim zeven jaar JavaScript, een diepe focus op React en Next.js, en de gewoonte snel te leveren zonder concessies aan kwaliteit."
   },
   "Nav": {
@@ -14,7 +14,7 @@
     "home": "Home"
   },
   "Hero": {
-    "availability": "Beschikbaar voor senior frontendrollen",
+    "availability": "Beschikbaar voor senior frontend- en fullstackrollen",
     "eyebrow": "Senior Frontend / Fullstack Developer",
     "name": "Mohamad Shadi Omar",
     "summary": "Ik bouw snelle, toegankelijke interfaces met React, Next.js en TypeScript — en gebruik moderne AI-workflows om sneller te leveren zonder in te leveren op kwaliteit.",
@@ -69,7 +69,7 @@
   "Experience": {
     "eyebrow": "02 — Ervaring",
     "title": "Waar ik heb gewerkt",
-    "description": "Vier rollen bij productbedrijven en bureaus in Nederland. Klantwerk is vertrouwelijk, dus dit is de korte versie."
+    "description": "Vijf rollen sinds 2019 bij productbedrijven en bureaus in Nederland. Klantwerk is vertrouwelijk, dus dit is de korte versie."
   },
   "About": {
     "eyebrow": "03 — Over mij",
@@ -81,6 +81,7 @@
       "frontend": "Frontend",
       "backend": "Backend",
       "data": "Data",
+      "testing": "Testen & kwaliteit",
       "tooling": "Tooling",
       "ai": "AI-workflows"
     },

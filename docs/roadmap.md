@@ -198,3 +198,4 @@ there are no separate task files.
 - **2026-11-10** — Arabic font no longer preloaded on EN/NL (4 unused weights, ~134 KB); AR keeps loading it on demand.
 - **2026-11-10** — Contact form shipped: shared Zod schema, server action with honeypot and rate limit, Resend delivery, mailto handoff when no key is configured, localized errors and `sonner` toasts.
 - **2026-11-09** — Fixed React 19 "script tag" console error by hoisting the theme init script into the layout head.
+- **2026-11-30** — Experience and skills realigned with the CV: KleurRijker B.V. (2019–2020) added in EN/NL/AR, a second bullet for Gofilex, Conclusion and We Are Eves, and a Testing & quality group (Jest, Playwright, Cypress, WCAG 2.1 AA, Core Web Vitals) plus Express, REST APIs, Microservices, Mongoose and Technical SEO. Availability and metadata now read "Senior Frontend / Fullstack Developer".
