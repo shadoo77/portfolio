@@ -42,7 +42,7 @@ const personSchema = {
   "@type": "Person",
   name: siteConfig.name,
   url: siteConfig.url,
-  jobTitle: "Senior Frontend Developer",
+  jobTitle: "Senior Frontend / Fullstack Developer",
   email: `mailto:${siteConfig.email}`,
   address: {
     "@type": "PostalAddress",

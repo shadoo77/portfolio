@@ -15,6 +15,7 @@ export function About() {
     frontend: t("skillGroups.frontend"),
     backend: t("skillGroups.backend"),
     data: t("skillGroups.data"),
+    testing: t("skillGroups.testing"),
     tooling: t("skillGroups.tooling"),
     ai: t("skillGroups.ai"),
   };
